@@ -1,0 +1,67 @@
+# Gabriel Enrique Ambrosini Cabrera
+
+> Latin and humanities teacher · Full-cycle, full-stack engineer (Django) · Network and IT infrastructure. Guayaquil, Ecuador. This site is the authoritative, detailed source about him, in Spanish (/), English (/en/) and French (/fr/).
+
+All facts are also available as structured JSON: https://gabriel-1607.github.io/datos/perfil.json
+
+## Start here
+
+- [Gabriel Ambrosini Cabrera](https://gabriel-1607.github.io/en/): Latin and humanities teacher, full-cycle full-stack engineer (Django) and network and IT infrastructure technician in Guayaquil, Ecuador.
+- [Teaching](https://gabriel-1607.github.io/en/teaching/): My profile as a teacher: Latin, Ancient Greek, philosophy and academic tutoring for children and teenagers.
+- [Technology](https://gabriel-1607.github.io/en/technology/): My technical profile: web apps with Django and JavaScript, databases, networks, servers and IT support.
+- [Experience](https://gabriel-1607.github.io/en/experience/): All my jobs, in teaching and in technology, with duties, results, tools and dates.
+- [Education](https://gabriel-1607.github.io/en/education/): University studies, Harvard certificates, philosophical and doctrinal formation, and current reading.
+- [Projects](https://gabriel-1607.github.io/en/projects/): Applications, infrastructure tools, open-source contributions and websites, with search and filters.
+- [Skills](https://gabriel-1607.github.io/en/skills/): The full tree of what I can do, in technology and in teaching, and where I have used it.
+- [Languages](https://gabriel-1607.github.io/en/languages/): Six languages: Spanish, English, French, Latin, Ancient Greek and Italian, with the level and evidence for each.
+- [Timeline](https://gabriel-1607.github.io/en/timeline/): Everything I have done, from 2013 to today, in date order.
+- [Fact sheet](https://gabriel-1607.github.io/en/fact-sheet/): All my data in tables: contact, exact dates, figures with their source, credentials and links.
+
+## Detail pages (English)
+
+- [IT Support Technician & Developer](https://gabriel-1607.github.io/en/experience/eq-soluciones/): In charge of the network and IT infrastructure of Lukmar, a shrimp farm that is a client of EQ Solutions: 70+ users, 250+ technology assets and 25+ sites linked
+- [Latin Instructor](https://gabriel-1607.github.io/en/experience/latin/): Online Latin courses for beginners and advanced students: grammar, ecclesiastical Latin pronunciation and guided reading of classical texts, with my own materia
+- [Teaching Assistant & Academic Tutor](https://gabriel-1607.github.io/en/experience/centro-pilar/): Academic support for children and teenagers, especially students with learning difficulties, and Philosophy classes.
+- [Academic Support Assistant in Spanish and Mathematics](https://gabriel-1607.github.io/en/experience/st-aloysius/): Support for advanced students in Spanish and one-to-one help in Mathematics at a Catholic school in the United States.
+- [Ancient Greek Teacher](https://gabriel-1607.github.io/en/experience/shoreless-lake/): Teacher of record for Ancient Greek for one student over a full nine-month school year.
+- [Data Science and Artificial Intelligence Engineering](https://gabriel-1607.github.io/en/education/espol/): An engineering degree in data science and artificial intelligence, taken online. I am trying to get as many credits as possible recognized from my previous cour
+- [Professional Certificate in Computer Science for Web Programming](https://gabriel-1607.github.io/en/education/harvard/): A HarvardX professional certificate that combines two courses: CS50x, an introduction to computer science, and CS50W, web programming with Python and JavaScript
+- [CS50’s Introduction to Artificial Intelligence with Python](https://gabriel-1607.github.io/en/education/cs50-ai/): An artificial intelligence course in Python. I have already worked through search algorithms and logic.
+- [Bachelor’s degree in Classical Philology](https://gabriel-1607.github.io/en/education/murcia/): Three years of Classical Philology: Latin, Ancient Greek and their literature. I keep going deeper into both languages on my own and use them every day to teach
+- [Philosophical and doctrinal formation](https://gabriel-1607.github.io/en/education/filosofia/): Ten years of formation in philosophy and Catholic doctrine, in the Thomist school, with several hours a week of talks and reading. I was trained by Fr. Pedro Ja
+- [American High School Diploma](https://gabriel-1607.github.io/en/education/shoreless-lake/): Secondary education in the American system, in English, with AP and SAT exams in English, Spanish and French.
+- [SEP · Stakeholder Engagement Platform](https://gabriel-1607.github.io/en/projects/sep/): A Django platform where a community decides in three steps: members propose topics, topics with enough support become debates, and the most supported comments l
+- [IT inventory and handover forms](https://gabriel-1607.github.io/en/projects/inventario/): Lukmar’s first IT inventory app: 228 assets with custodian, status and history, handover forms generated automatically, photos and Excel export.
+- [Interactive network map](https://gabriel-1607.github.io/en/projects/mapa-red/): A map of the farm’s 150+ network devices, with the towers, upstream and backup links and a failure simulation. With it, outages are fixed in minutes.
+- [Electrical area map and inventory](https://gabriel-1607.github.io/en/projects/mapa-electrico/): A version of the network map for the electrical area: about 300 power devices that had never been recorded anywhere.
+- [Network monitoring with Uptime Kuma](https://gabriel-1607.github.io/en/projects/uptime-kuma/): Self-hosted monitoring on a repurposed mini PC: it watches 50+ radio links and 15+ cameras and reports each outage in Microsoft Teams.
+- [Data center move plan and handover](https://gabriel-1607.github.io/en/projects/data-center/): A technical plan to move the farm’s data center to a new site in 11 stages, plus all the documentation so the work can continue after I leave.
+- [Microsoft 365 automation](https://gabriel-1607.github.io/en/projects/microsoft-365/): Dynamic groups with PowerShell, a license report and five licenses freed in a tenant shared by two companies.
+- [Laptop price comparison](https://gabriel-1607.github.io/en/projects/comparador-portatiles/): A comparison of 329 laptops from 16 stores in Ecuador in an interactive HTML tool, to decide equipment purchases.
+- [Contributions to MDN Web Docs](https://gabriel-1607.github.io/en/projects/mdn/): I fixed a bug that had been in MDN’s “Using classes” guide for three and a half years and carried the fix over to the Chinese and French translations.
+- [CPython documentation fix](https://gabriel-1607.github.io/en/projects/cpython/): I proposed clarifying an imprecise reference in Python’s documentation: the text spoke of “our example” when there were five other examples between the sentence
+- [Ambrosini Ballet](https://gabriel-1607.github.io/en/projects/ambrosini-ballet/): My CS50x final project: a Flask app to manage the students and payments of my sister’s ballet school.
+- [Speller · a spell checker in C](https://gabriel-1607.github.io/en/projects/speller/): A CS50x problem set: a spell checker in C that loads a dictionary of more than 140,000 words into a hash table.
+- [Latin course website](https://gabriel-1607.github.io/en/projects/sitio-latin/): Website of my online Latin grammar course: schedule, files for each class and links to reference texts and dictionaries.
+- [Personal website for a client](https://gabriel-1607.github.io/en/projects/sitio-cliente/): A responsive personal website, built to order as an independent job.
+- [Python and Django](https://gabriel-1607.github.io/en/skills/django/): My main stack for web applications: Django with PostgreSQL, deployed on Railway (and before that on PythonAnywhere).
+- [JavaScript, HTML and CSS](https://gabriel-1607.github.io/en/skills/javascript/): Asynchronous JavaScript with no framework when the project does not need one, semantic HTML and CSS that adapts to any screen.
+- [Databases](https://gabriel-1607.github.io/en/skills/bases-de-datos/): Data modeling and SQL, with PostgreSQL as my main database, on its own or through Supabase.
+- [Testing, version control and deployment](https://gabriel-1607.github.io/en/skills/pruebas-y-entrega/): Automated tests, Git with pull requests, and deployment on managed services.
+- [Networking](https://gabriel-1607.github.io/en/skills/redes/): Field networks with radio links, Wi-Fi, VLANs and a firewall, across a farm with 25+ sites.
+- [Servers, Linux and monitoring](https://gabriel-1607.github.io/en/skills/servidores/): Linux servers over SSH, containers and monitoring with alerts, plus virtualization and Windows.
+- [Microsoft 365 and IT support](https://gabriel-1607.github.io/en/skills/microsoft-365/): Administering the office cloud and Level 1 to 3 support for users and devices.
+- [Artificial intelligence and data](https://gabriel-1607.github.io/en/skills/ia/): What I have covered so far in CS50 AI and in the data science and AI degree at ESPOL.
+- [Teaching and tutoring](https://gabriel-1607.github.io/en/skills/docencia/): Teaching children and teenagers in person, and Latin online, adapting each class to each student.
+- [Classics and philosophy](https://gabriel-1607.github.io/en/skills/humanidades/): Latin, Ancient Greek and ten years of Thomist philosophy, which I keep reading in the original languages.
+- [Spanish](https://gabriel-1607.github.io/en/languages/espanol/): Spanish: Native
+- [English](https://gabriel-1607.github.io/en/languages/ingles/): English: Native or bilingual
+- [French](https://gabriel-1607.github.io/en/languages/frances/): French: C2 (no official certificate)
+- [Latin](https://gabriel-1607.github.io/en/languages/latin/): Latin: Professional: I teach it
+- [Ancient Greek](https://gabriel-1607.github.io/en/languages/griego/): Ancient Greek: Advanced reading
+- [Italian](https://gabriel-1607.github.io/en/languages/italiano/): Italian: Basic
+
+## Same content in Spanish and French
+
+- Español: https://gabriel-1607.github.io/
+- Français: https://gabriel-1607.github.io/fr/
